@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav Omkar Wakode | Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Gaurav Omkar Wakode — Final-year Electronics & Telecommunication Engineering student (CGPA 8.81) building full-stack applications, AI RAG pipelines, and cloud-deployed systems.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6.4.0 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+        <div class="preloader-ring"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+
+    <!-- Floating Pill Navbar -->
+    <nav class="glass-morphism" aria-label="Primary Navigation">
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#timeline">Journey</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <canvas id="particleCanvas" aria-hidden="true"></canvas>
+        <div class="hero-content">
+            <p class="hero-greeting">Hi, I'm</p>
+            <h1 class="hero-title">Gaurav Omkar Wakode</h1>
+            <div class="typewriter-container">
+                <span class="typewriter-text" id="typewriterText"></span><span class="typewriter-caret" aria-hidden="true">|</span>
+            </div>
+            <p class="hero-subtitle">Aspiring Associate Software Engineer &middot; Full-Stack &middot; AI / RAG &middot; AWS</p>
+            <div class="hero-actions">
+                <a href="#contact" class="cta-button cta-primary">
+                    <span>Let's Connect</span>
+                </a>
+                <a href="protfolio.pdf" download="Gaurav_Omkar_Wakode_Resume.pdf" class="cta-button cta-outline">
+                    <i class="fas fa-download"></i>
+                    <span>Download Resume</span>
+                </a>
+            </div>
+            <p class="hero-location">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Pune, Maharashtra, India</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p class="section-subtitle">Bridging software engineering, AI pipelines, and embedded systems</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I am a final-year <span class="about-highlight">Electronics &amp; Telecommunication Engineering</span> student at
+                        <span class="about-highlight">JSPM RSCOE, Pune</span> (<span class="about-highlight">CGPA: 8.81</span>, graduating 2027),
+                        seeking an <span class="about-highlight">Associate Software Engineer</span> role where I can build reliable, scalable software.
+                    </p>
+                    <p>
+                        My core strengths lie in <span class="about-highlight">Python, C++, and C</span>, alongside
+                        <span class="about-highlight">Data Structures &amp; Algorithms</span>, <span class="about-highlight">OOP</span>,
+                        <span class="about-highlight">DBMS</span>, and <span class="about-highlight">Computer Networks</span>. I have hands-on experience
+                        developing full-stack applications with <span class="about-highlight">React, TypeScript, Node.js, Express, REST APIs, JWT authentication, and PostgreSQL</span>,
+                        and deploying them on <span class="about-highlight">AWS</span>.
+                    </p>
+                    <p>
+                        Beyond web engineering, I build <span class="about-highlight">RAG pipelines and tool-calling AI agents</span> using
+                        <span class="about-highlight">LangChain and FAISS</span>, and work with embedded hardware (<span class="about-highlight">ESP32, Arduino, STM32</span>) —
+                        including research on a LoRa-based smart water distribution system accepted for publication at
+                        <span class="about-highlight">IIT Bombay SANKET</span>.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="about-photo-card glass-morphism">
+                        <img src="assets/profile.jpg" alt="Gaurav Omkar Wakode portrait" loading="lazy">
+                        <div class="about-photo-badge">
+                            <span>B.Tech E&amp;TC &middot; 2027</span>
+                            <strong>CGPA 8.81</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Technical Skills</h2>
+                <p class="section-subtitle">Languages, core computer science, full-stack, cloud, and AI</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-card glass-morphism">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Programming</h3>
+                    <ul class="skill-list">
+                        <li>Python</li>
+                        <li>C++ &amp; C</li>
+                        <li>JavaScript &amp; TypeScript</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card glass-morphism">
+                    <div class="skill-icon"><i class="fas fa-sitemap"></i></div>
+                    <h3>Core CS</h3>
+                    <ul class="skill-list">
+                        <li>Data Structures &amp; Algorithms</li>
+                        <li>Object-Oriented Programming (OOP)</li>
+                        <li>Complexity Analysis</li>
+                        <li>DBMS &amp; Computer Networks</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card glass-morphism">
+                    <div class="skill-icon"><i class="fas fa-server"></i></div>
+                    <h3>Web &amp; Backend</h3>
+                    <ul class="skill-list">
+                        <li>React &amp; Axios</li>
+                        <li>Node.js &amp; Express</li>
+                        <li>REST API Design</li>
+                        <li>JWT Authentication</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card glass-morphism">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>Databases</h3>
+                    <ul class="skill-list">
+                        <li>PostgreSQL (Schema Design)</li>
+                        <li>Joins, Aggregations &amp; Subqueries</li>
+                        <li>Parameterized SQL</li>
+                        <li>MongoDB</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card glass-morphism">
+                    <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+                    <h3>Cloud &amp; Tools</h3>
+                    <ul class="skill-list">
+                        <li>AWS &amp; Docker</li>
+                        <li>Git &amp; GitHub</li>
+                        <li>Linux Fundamentals</li>
+                        <li>VS Code &amp; IntelliJ IDEA</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card glass-morphism">
+                    <div class="skill-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>Embedded &amp; AI</h3>
+                    <ul class="skill-list">
+                        <li>RAG with LangChain &amp; FAISS</li>
+                        <li>LLM APIs &amp; Prompt Engineering</li>
+                        <li>ESP32, Arduino &amp; STM32</li>
+                        <li>SPI, I2C &amp; UART</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <p class="section-subtitle">Full-stack platforms, AI pipelines, and relational systems</p>
+            </div>
+            <div class="projects-grid projects-case-study">
+                <!-- Project 1: Job Board -->
+                <article class="project-card glass-morphism">
+                    <a href="https://github.com/gauravwakode864-web" target="_blank" rel="noopener noreferrer" class="project-banner">
+                        <div class="project-banner-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <span class="project-badge">Deployed on AWS</span>
+                        <div class="project-banner-overlay">
+                            <span>View Repository <i class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </a>
+                    <div class="project-body">
+                        <div class="project-header-row">
+                            <h3>Job Board — Full-Stack Recruiting Platform</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/gauravwakode864-web" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            A two-role (employer/candidate) recruiting platform with a secure REST API, JWT authentication,
+                            role-based authorization, keyword- and skill-based job filtering, and AWS deployment.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">JWT</span>
+                            <span class="tag">Axios</span>
+                            <span class="tag">AWS</span>
+                        </div>
+                        <div class="case-study-grid">
+                            <div class="case-study-box">
+                                <h4>Authentication &amp; Roles</h4>
+                                <p>Built a two-role (employer/candidate) application with a secure REST API, JWT authentication, and role-based authorization for job postings and applications.</p>
+                            </div>
+                            <div class="case-study-box">
+                                <h4>Database Schema</h4>
+                                <p>Designed a normalized PostgreSQL schema for users, jobs, and applications with keyword- and skill-based filtering and a multi-status application workflow.</p>
+                            </div>
+                            <div class="case-study-box">
+                                <h4>Frontend Engineering</h4>
+                                <p>Built the React + TypeScript frontend featuring protected routes, client-side form validation, and structured Axios API integration.</p>
+                            </div>
+                            <div class="case-study-box">
+                                <h4>Cloud Deployment</h4>
+                                <p>Deployed the full-stack application to AWS with proper environment variable configuration and production separation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: AI Document Assistant -->
+                <article class="project-card glass-morphism">
+                    <a href="https://github.com/gauravwakode864-web" target="_blank" rel="noopener noreferrer" class="project-banner">
+                        <div class="project-banner-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <span class="project-badge">RAG &amp; Tool-Calling Agent</span>
+                        <div class="project-banner-overlay">
+                            <span>View Repository <i class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </a>
+                    <div class="project-body">
+                        <div class="project-header-row">
+                            <h3>AI Document Assistant — RAG Pipeline &amp; Agent</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/gauravwakode864-web" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            A modular Python Retrieval-Augmented Generation pipeline with a multi-step tool-calling agent
+                            that cites retrieved document sources and integrates SQL lookups and calculations.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">LangChain</span>
+                            <span class="tag">FAISS</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">RAG</span>
+                            <span class="tag">OOP</span>
+                            <span class="tag">Prompt Engineering</span>
+                        </div>
+                        <div class="case-study-grid">
+                            <div class="case-study-box">
+                                <h4>RAG Pipeline</h4>
+                                <p>Built an end-to-end Python pipeline (document loading, chunking, embeddings, FAISS vector search) answering questions from retrieved text with source references.</p>
+                            </div>
+                            <div class="case-study-box">
+                                <h4>Tool-Calling Agent</h4>
+                                <p>Designed an intelligent agent that chooses between document search, a SQL database lookup, and a calculator tool to solve multi-step tasks.</p>
+                            </div>
+                            <div class="case-study-box">
+                                <h4>OOP Architecture</h4>
+                                <p>Structured the codebase with dedicated OOP classes for loader, retriever, tools, and agent to keep modules clean and reusable.</p>
+                            </div>
+                            <div class="case-study-box">
+                                <h4>Prompt Versioning</h4>
+                                <p>Versioned prompt templates, evaluated them against a fixed benchmark question set, and documented outcomes in the README.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: TaskFlow -->
+                <article class="project-card glass-morphism">
+                    <a href="https://github.com/gauravwakode864-web" target="_blank" rel="noopener noreferrer" class="project-banner">
+                        <div class="project-banner-icon">
+                            <i class="fas fa-columns"></i>
+                        </div>
+                        <span class="project-badge">Kanban Task Manager</span>
+                        <div class="project-banner-overlay">
+                            <span>View Repository <i class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </a>
+                    <div class="project-body">
+                        <div class="project-header-row">
+                            <h3>TaskFlow — Team Task Manager</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/gauravwakode864-web" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-outline">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            A Kanban-style team task manager supporting To Do, In Progress, and Done workflows with
+                            user task assignment, JWT authentication, and parameterized PostgreSQL persistence.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">JWT</span>
+                            <span class="tag">REST API</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                        <div class="case-study-grid">
+                            <div class="case-study-box">
+                                <h4>Kanban Workflow</h4>
+                                <p>Built an interactive Kanban-style tracker (To Do / In Progress / Done) with task assignment and status transitions across team members.</p>
+                            </div>
+                            <div class="case-study-box">
+                                <h4>Secure REST API</h4>
+                                <p>Implemented a JWT-authenticated REST API enforcing access control across task creation, assignment, and updates.</p>
+                            </div>
+                            <div class="case-study-box">
+                                <h4>Relational Schema</h4>
+                                <p>Designed a relational PostgreSQL schema cleanly linking users to both owned and assigned tasks.</p>
+                            </div>
+                            <div class="case-study-box">
+                                <h4>Data Security</h4>
+                                <p>Enforced parameterized SQL queries across all database operations to maintain data accuracy and prevent SQL injection.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Journey Timeline Section -->
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Education &amp; Certifications</h2>
+                <p class="section-subtitle">Academic foundation, certifications, and key milestones</p>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-line" aria-hidden="true"></div>
+
+                <!-- Item 1: B.Tech -->
+                <div class="timeline-item">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-card glass-morphism">
+                        <span class="timeline-date">2023 – 2027</span>
+                        <h3>B.Tech, Electronics &amp; Telecommunication</h3>
+                        <p class="timeline-place">JSPM RSCOE, Pune &middot; CGPA: 8.81</p>
+                        <ul class="timeline-bullets">
+                            <li>Core coursework in Data Structures &amp; Algorithms and Object-Oriented Programming</li>
+                            <li>Database Management Systems (DBMS) and Computer Networks</li>
+                            <li>Microprocessors &amp; Microcontrollers (ESP32, Arduino, STM32)</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">CGPA 8.81</span>
+                            <span class="tag">DSA</span>
+                            <span class="tag">OOP</span>
+                            <span class="tag">DBMS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2: NPTEL Big Data Computing -->
+                <div class="timeline-item">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-card glass-morphism">
+                        <span class="timeline-date">Jul – Oct 2026</span>
+                        <h3>Big Data Computing — Elite Certification</h3>
+                        <p class="timeline-place">NPTEL (IIT Roorkee) &middot; 12-Week Course</p>
+                        <ul class="timeline-bullets">
+                            <li>Completed 12-week technical certification from IIT Roorkee with Elite standing</li>
+                            <li>Covered distributed data processing concepts and large-scale computing foundations</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">IIT Roorkee</span>
+                            <span class="tag">Big Data</span>
+                            <span class="tag">Elite</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3: NPTEL Public Speaking + Sports Fest -->
+                <div class="timeline-item">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-card glass-morphism">
+                        <span class="timeline-date">2025 (Jul – Oct)</span>
+                        <h3>Public Speaking (Elite) &amp; Sports Coordinator</h3>
+                        <p class="timeline-place">NPTEL (IIT Roorkee) &amp; Intercollege Sports Fest, JSPM RSCOE</p>
+                        <ul class="timeline-bullets">
+                            <li>Earned Elite certification in the 12-week NPTEL Public Speaking course (IIT Roorkee)</li>
+                            <li>Served as Sports Coordinator for Intercollege Sports Fest (2025), managing logistics, budgets, and timelines across teams and vendors</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Leadership</span>
+                            <span class="tag">Public Speaking</span>
+                            <span class="tag">Event Ops</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4: Cloud & GenAI Certifications -->
+                <div class="timeline-item">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-card glass-morphism">
+                        <span class="timeline-date">Cloud &amp; AI Credentials</span>
+                        <h3>AWS, Azure &amp; Generative AI Certifications</h3>
+                        <p class="timeline-place">AWS &middot; Microsoft &middot; Tata Forage</p>
+                        <ul class="timeline-bullets">
+                            <li>AWS Technical Essentials &amp; Microsoft Azure Fundamentals (AZ-900)</li>
+                            <li>Introduction to Generative AI — LLM fundamentals, prompt engineering, and responsible AI usage</li>
+                            <li>Tata Forage — GenAI Powered Data Analytics Job Simulation</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">AWS</span>
+                            <span class="tag">AZ-900</span>
+                            <span class="tag">GenAI</span>
+                            <span class="tag">Tata Forage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5: HSC -->
+                <div class="timeline-item">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-card glass-morphism">
+                        <span class="timeline-date">2021 – 2023</span>
+                        <h3>HSC (Science)</h3>
+                        <p class="timeline-place">CS Kothari Jr. College, Nandura &middot; 67.00%</p>
+                        <ul class="timeline-bullets">
+                            <li>Completed Higher Secondary Certificate in Science stream prior to engineering</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Science</span>
+                            <span class="tag">67.00%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Leadership Section -->
+    <section id="achievements" class="section achievements-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Leadership &amp; Achievements</h2>
+                <p class="section-subtitle">Research, leadership, and technical community milestones</p>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card glass-morphism">
+                    <div class="achievement-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Research Publication — IIT Bombay SANKET</h3>
+                        <p>
+                            Research paper on a LoRa-based smart water distribution system accepted for
+                            <strong>IIT Bombay SANKET</strong>, combining embedded hardware and long-range IoT telemetry.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-morphism">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Sports Coordinator — Intercollege Sports Fest (2025)</h3>
+                        <p>
+                            Led cross-functional execution at JSPM RSCOE (2025), managing logistics, budgets,
+                            and scheduling timelines across participating teams and external vendors.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-morphism">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>IETE Member &amp; Dual NPTEL Elite Scholar</h3>
+                        <p>
+                            Active Member of IETE alongside dual 12-week IIT Roorkee NPTEL Elite certifications
+                            (Big Data Computing &amp; Public Speaking), AWS Technical Essentials, and Azure AZ-900.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container contact-container">
+            <div class="section-header">
+                <h2>Let's Connect</h2>
+                <p class="section-subtitle">Open to Associate Software Engineer roles and engineering collaborations</p>
+            </div>
+
+            <div class="contact-card glass-morphism">
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <input type="text" id="contactName" name="name" required autocomplete="name" placeholder=" ">
+                        <label for="contactName">Your Name</label>
+                        <span class="input-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="contactEmail" name="email" required autocomplete="email" placeholder=" ">
+                        <label for="contactEmail">Email Address</label>
+                        <span class="input-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="contactMessage" name="message" rows="4" required placeholder=" "></textarea>
+                        <label for="contactMessage">Your Message</label>
+                        <span class="input-line"></span>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <div id="formSuccess" class="form-success" aria-live="polite">
+                    <svg class="checkmark-svg" viewBox="0 0 52 52" aria-hidden="true">
+                        <circle class="checkmark-circle" cx="26" cy="26" r="24" fill="none"/>
+                        <path class="checkmark-check" fill="none" d="M14 27l7 7 16-16"/>
+                    </svg>
+                    <h3>Message Ready!</h3>
+                    <p>Opening your email client to reach gauravwakode864@gmail.com.</p>
+                </div>
+
+                <p class="contact-fallback">
+                    Prefer direct email? <a href="mailto:gauravwakode864@gmail.com">gauravwakode864@gmail.com</a> &middot; <a href="tel:+917499364260">+91-7499364260</a>
+                </p>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://github.com/gauravwakode864-web" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/gaurav-wakode-384a9b2b7" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:gauravwakode864@gmail.com" class="social-icon" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="tel:+917499364260" class="social-icon" aria-label="Phone">
+                    <i class="fas fa-phone"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Gaurav Omkar Wakode. All rights reserved.</p>
+    </footer>
+
+    <!-- External Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
